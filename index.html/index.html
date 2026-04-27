@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقعي التعليمي الشخصي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">أكاديمية المبدعين</div>
+        <ul>
+            <li><a href="#home">الرئيسية</a></li>
+            <li><a href="#about">عني</a></li>
+            <li><a href="#lessons">الدروس</a></li>
+            <li><a href="#quiz">اختبر نفسك</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero">
+        <h1>مرحباً بكم في منصتي التعليمية</h1>
+        <p>نتعلم البرمجة وتكنولوجيا التعليم ببساطة</p>
+        <a href="#lessons" class="btn-main">ابدأ التعلم الآن</a>
+    </header>
+
+    <section id="about" class="section">
+        <h2>من أنا؟</h2>
+        <p>أنا متخصصة في تكنولوجيا التعليم ومطورة واجهات ويب. أهدف إلى تبسيط العلوم التقنية للطلاب.</p>
+    </section>
+
+    <section id="lessons" class="section bg-light">
+        <h2>الدروس التعليمية</h2>
+        <div class="cards-container" id="lessons-grid">
+            </div>
+    </section>
+
+    <section id="quiz" class="section">
+        <h2>تحدي المعلومات</h2>
+        <div class="quiz-box">
+            <p id="quiz-question">هل أنت مستعد لبدء التحدي؟</p>
+            <div id="quiz-options"></div>
+            <button id="quiz-btn" onclick="startQuiz()">ابدأ الاختبار</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>جميع الحقوق محفوظة &copy; 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
